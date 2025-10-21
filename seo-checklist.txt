@@ -1,0 +1,145 @@
+SEO CHECKLIST - ABT Dental Website
+=====================================
+
+ÎNAINTE DE LANȘARE - Verificări obligatorii:
+
+1. META TAGS
+   □ Title tags unice pentru fiecare pagină (max 60 caractere)
+   □ Meta descriptions unice (max 160 caractere)
+   □ Keywords relevante în title și description
+   □ Canonical URLs setate corect
+   □ Hreflang tags pentru limba română (ro-RO)
+
+2. STRUCTURED DATA (JSON-LD)
+   □ LocalBusiness schema implementat
+   □ Dentist schema cu informații complete
+   □ FAQPage schema pentru întrebări frecvente
+   □ BreadcrumbList schema
+   □ Article schema pentru blog posts
+   □ Validare cu Google Rich Results Test
+
+3. IMAGINI
+   □ Alt text descriptiv pentru toate imaginile
+   □ Loading="lazy" implementat
+   □ Format WebP cu fallback JPEG
+   □ Dimensiuni optimizate (max 1920px lățime)
+   □ Nume fișiere descriptive (ex: implant-dentar-straumann.jpg)
+
+4. PERFORMANȚĂ
+   □ PageSpeed Insights score > 90
+   □ Core Web Vitals în limitele verzi
+   □ LCP < 2.5s
+   □ FID < 100ms
+   □ CLS < 0.1
+   □ Bundle size < 500KB (excluzând imagini)
+
+5. MOBILE FRIENDLY
+   □ Test Google Mobile-Friendly
+   □ Viewport meta tag setat
+   □ Touch targets min 44px
+   □ Text lizibil fără zoom
+   □ Meniu hamburger funcțional
+
+6. ACCESIBILITATE
+   □ Contrast ratio > 4.5:1 pentru text
+   □ ARIA labels pentru elemente interactive
+   □ Skip links implementate
+   □ Keyboard navigation funcțională
+   □ Screen reader compatibility
+
+7. TECHNICAL SEO
+   □ Sitemap.xml generat și validat
+   □ Robots.txt configurat corect
+   □ 404 page personalizată
+   □ Redirects 301 pentru URL-uri vechi
+   □ HTTPS implementat
+   □ SSL certificate valid
+
+8. CONTENT SEO
+   □ H1 tags unice pe fiecare pagină
+   □ Structura H2, H3 logică
+   □ Keywords density 1-2%
+   □ Internal linking implementat
+   □ External links cu rel="nofollow"
+   □ Content length optim (min 300 cuvinte)
+
+9. LOCAL SEO
+   □ NAP (Name, Address, Phone) consistent
+   □ Google My Business optimizat
+   □ Local keywords în conținut
+   □ Schema markup pentru adresă
+   □ Coordonate GPS precise
+
+10. SOCIAL MEDIA
+    □ Open Graph tags complete
+    □ Twitter Card tags
+    □ Social media images (1200x630px)
+    □ Social sharing buttons funcționale
+
+11. ANALYTICS & TRACKING
+    □ Google Analytics 4 implementat
+    □ Google Search Console conectat
+    □ Facebook Pixel (opțional)
+    □ Conversion tracking setat
+    □ Goals configurate
+
+12. SECURITY
+    □ Security headers implementate
+    □ Content Security Policy
+    □ XSS protection activat
+    □ CSRF protection
+    □ Regular security updates
+
+13. BACKUP & MONITORING
+    □ Backup automat configurat
+    □ Uptime monitoring
+    □ Error tracking (Sentry)
+    □ Performance monitoring
+    □ Regular content updates
+
+14. COMPLIANCE
+    □ GDPR compliance verificat
+    □ Cookie policy implementată
+    □ Privacy policy actualizată
+    □ Terms and conditions complete
+    □ Legal pages accesibile
+
+15. TESTING FINAL
+    □ Cross-browser testing (Chrome, Firefox, Safari, Edge)
+    □ Mobile testing pe device-uri reale
+    □ Speed test pe conexiuni lente
+    □ Form functionality testat
+    □ Contact information verificat
+
+COMENZI PENTRU TESTARE:
+=======================
+
+# Testare locală
+npm run dev
+lighthouse http://localhost:3000
+
+# Build și testare producție
+npm run build
+npm run start
+lighthouse http://localhost:3000
+
+# Validare HTML
+npx html-validate public/
+
+# Testare accesibilitate
+npx axe-cli http://localhost:3000
+
+# Testare mobile
+npx lighthouse http://localhost:3000 --view
+
+TOOLS RECOMANDATE:
+==================
+- Google PageSpeed Insights
+- Google Mobile-Friendly Test
+- Google Rich Results Test
+- GTmetrix
+- WebPageTest
+- Screaming Frog SEO Spider
+- SEMrush/Ahrefs (pentru analiză avansată)
+
+NOTA: Completează toate checkbox-urile înainte de lansare!
